@@ -78,10 +78,25 @@
 
 
 
-# # # question-28
+# # question-28
 
 # num=58321
-# max=""
-# largest_digit=int(num)%10
+# store=""
+# c=0
+# for i in range(len(str(num))):
+#     largest_digit=num%10
 
-# for i in range(log10(num)+1):
+#     if largest_digit>c:
+#         c=largest_digit
+
+#     num=num//10
+# print(c)
+
+
+
+
+
+
+
+
+# question-29
