@@ -99,4 +99,16 @@
 
 
 
-# question-29
+# # question-29
+
+# num=58321
+# store=""
+# c=9
+# for i in range(len(str(num))):
+#     smallest_digit=num%10
+
+#     if c<smallest_digit:
+#         c=smallest_digit
+
+#     num=num%10
+# print(c)
