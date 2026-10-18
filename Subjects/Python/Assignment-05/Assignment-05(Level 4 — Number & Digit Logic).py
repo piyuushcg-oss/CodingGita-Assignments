@@ -112,3 +112,22 @@
 
 #     num=num%10
 # print(c)
+
+
+
+
+
+# question-30
+
+# num=2345
+# c=0
+# s=""
+# for i in range(len(str(num))):
+#     d=num%10
+#     c=c*10+d
+#     num=num//10
+# print(c)
+
+
+
+# question-31

@@ -76,3 +76,112 @@
 
 # question-28
 
+# n=10
+# c=0
+# d=1
+# while d<=10:
+#     c=c+d
+#     d+=1
+# print(c)
+
+
+
+
+# question-29
+
+# f=2
+# n=1
+# c=0
+# while f<=n:
+#     c=c+f
+#     f+=2
+# print(c)
+
+
+
+# question-30
+
+# f=1
+# n=7
+# c=0
+# while f<=n:
+#     c=c+f
+#     f+=2
+# print(c)
+
+
+
+
+# question-31
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# question-34
+
+# n=10
+# c=1
+# d=1
+# while d<=4:
+#     c=c*d
+#     d+=1
+# print(c)
+
+
+
+
+# question-35
+
+# f=3
+# n=7
+# c=0
+# while f<=n:
+#     c=c+f
+#     f+=1
+# print(c)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# question-43
+
+# n=5340
+# d=len(str(n))
+# c=1
+# s=""
+# f=0
+# while c<=d:
+#     s=n%10
+#     f=f*10+s
+#     n=n//10
+#     c+=1
+# print(f)
+
+
+x
