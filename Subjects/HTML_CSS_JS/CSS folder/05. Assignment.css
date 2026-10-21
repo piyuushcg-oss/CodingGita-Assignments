@@ -1,0 +1,253 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main {
+    border: 1px solid red;
+    height: 750px;
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+}
+
+.green_red {
+    border: 1px solid black;
+    height: 290px;
+    width: 697px;
+    display: flex;
+    /* justify-content: space-between; */
+}
+
+.red {
+    border: 1px solid red;
+    width: 290px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+}
+
+.second_red {
+    border: 1px solid rgb(254, 254, 254);
+    height: 190px;
+    width: 190px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+
+}
+
+.inside_red_one {
+    /* border: 1px solid black; */
+    height: 90px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.red_circle_one {
+    border: 1px solid red;
+    border-radius: 50%;
+    display: flex;
+    width: 45px;
+    height: 45px;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+}
+
+.red_circle_one div {
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 50%;
+    display: flex;
+    width: 32px;
+    height: 32px;
+    background-color: white;
+}
+
+.green_star {
+    border: 1px solid rgb(0, 0, 0);
+    width: 169px;
+    display: flex;
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+
+}
+
+.first_one_star {
+    /* border: 1px solid black; */
+    width: 64px;
+}
+
+.first_one_star div {
+    border: 2px solid black;
+    height: 46px;
+    width: 54px;
+}
+
+.red_star_red {
+    /* border: 1px solid black; */
+    height: 45px;
+    width: 45px;
+    background-color: #008002;
+    font-size: 37px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.green {
+    border: 1px solid #008002;
+    width: 290px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #008002;
+}
+
+
+.inside_red_one {
+    /* border: 1px solid black; */
+    height: 90px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.green_circle_one {
+    border: 1px solid #008002;
+    border-radius: 50%;
+    display: flex;
+    width: 45px;
+    height: 45px;
+    justify-content: center;
+    align-items: center;
+    background-color: #008002;
+}
+
+.green_circle_one div {
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 50%;
+    display: flex;
+    width: 32px;
+    height: 32px;
+    background-color: white;
+}
+
+.second_green {
+    border: 1px solid rgb(254, 254, 254);
+    height: 190px;
+    width: 190px;
+    background-color: white;
+}
+
+.main_finish {
+    border: 1px solid black;
+    height: 160px;
+    width: 697px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.black_red_main {
+    /* border: 1px solid black; */
+    width: 260px;
+    display: flex;
+
+}
+
+
+.blue_yellow {
+    border: 1px solid black;
+    height: 290px;
+    width: 697px;
+    display: flex;
+}
+
+
+
+
+.yellow_star {
+    /* border: 1px solid black; */
+    height: 160px;
+    width: 270px;
+    margin-left: 14px;
+    display: flex;
+    flex-direction: column;
+}
+
+.red_star {
+    /* border: 1px solid rgb(0, 0, 0); */
+    height: 160px;
+    width: 263px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.star_first_line {
+    /* border: 1px solid red; */
+    width: 268px;
+    height: inherit;
+    display: flex;
+}
+
+.line_red_first_star {
+    border: 1px solid black;
+    width: inherit;
+    ;
+}
+
+.ludo-center {
+    width: 160px;
+    height: 160px;
+    position: relative;
+    /* border: 1px solid #000; */
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 3px;
+}
+
+.triangle {
+    border: 1px solid black;
+    position: absolute;
+    width: 165px;
+    height: 160px;
+    top: 0;
+    left: 0;
+    /* margin-right: 13px; */
+}
+
+/* Red Triangle (Left) */
+.triangle.red {
+    background-color: #ff0000;
+    /* margin-right: 20px; */
+    clip-path: polygon(0 0, 50% 50%, 0 100%);
+}
+
+/* Green Triangle (Top) */
+.triangle.green {
+    background-color: #008000;
+    clip-path: polygon(0 0, 100% 0, 50% 50%);
+}
+
+/* Yellow Triangle (Right) */
+.triangle.yellow {
+    background-color: #ffd700;
+    clip-path: polygon(100% 0, 100% 100%, 50% 50%);
+}
+
+/* Blue Triangle (Bottom) */
+.triangle.blue {
+    background-color: #0000ff;
+    clip-path: polygon(0 100%, 100% 100%, 50% 50%);
+}

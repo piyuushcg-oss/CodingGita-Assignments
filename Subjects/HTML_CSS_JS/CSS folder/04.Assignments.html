@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUDOKU</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+
+        }
+
+        .main {
+            border: 1px solid black;
+            display: flex;
+            flex-direction: column;
+            height: 1050px;
+        }
+
+        .header {
+            /* border: 1px solid red; */
+            display: flex;
+            height: 150px;
+            width: 100vw;
+            align-items: last baseline;
+            justify-content: space-around;
+        }
+
+        .sudoku {
+            display: flex;
+            text-decoration: none;
+            font-size: xx-large;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: black;
+
+        }
+
+        .body {
+            /* border: 1px solid green; */
+            display: flex;
+            height: 900px;
+            width: 100vw;
+            justify-content: space-around;
+            margin-top: 40px;
+            /* align-content:space-between; */
+        }
+
+        .inside_one_box {
+            border: 4px solid rgb(0, 0, 0);
+            height: 399px;
+            width: 435px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .eight {
+            border: 1px solid black;
+            height: 130px;
+            width: 432px;
+            display: flex;
+        }
+
+        .mid_four {
+            /* border: 1px solid rgb(146, 145, 145); */
+            width: 33vw;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .first_one_eight {
+            border: 1px solid rgb(146, 145, 145);
+            display: flex;
+            flex-direction: row;
+            height: 32vh;
+            width: 142px
+        }
+
+        .red_eight {
+            border: 1px solid rgb(113, 112, 112);
+            width: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 28px;
+            font-weight: 600;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .mid_four_1 {
+            /* border: 1px solid rgb(0, 0, 0); */
+            width: 32vw;
+            display: flex;
+            flex-direction: column;
+            background-color: #A9D8B8;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="header">
+            <div>
+                <a href="" class="sudoku">SUDOKU</a>
+            </div>
+            <div>
+                <a href="" class="sudoku">SUDOKU</a>
+            </div>
+        </div>
+        <div class="body">
+            <div class="inside_one_box">
+                <div class="eight">
+                    <div class="mid_four">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mid_four_1">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mid_four">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="eight">
+                    <div class="mid_four_1">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mid_four">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mid_four_1">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="eight">
+                    <div class="mid_four">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mid_four_1">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mid_four">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="inside_one_box">
+                <div class="eight">
+                    <div class="mid_four">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mid_four_1">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mid_four">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="eight">
+                    <div class="mid_four_1">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mid_four">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mid_four_1">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="eight">
+                    <div class="mid_four">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mid_four_1">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mid_four">
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                8
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+                                6
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+
+                            </div>
+                            <div class="red_eight">
+                                4
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                        <div class="first_one_eight">
+                            <div class="red_eight">
+                                2
+                            </div>
+                            <div class="red_eight">
+                            </div>
+                            <div class="red_eight">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
