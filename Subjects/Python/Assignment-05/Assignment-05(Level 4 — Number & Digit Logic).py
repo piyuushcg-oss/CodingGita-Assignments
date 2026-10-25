@@ -131,3 +131,16 @@
 
 
 # question-31
+
+# num=1221
+# c=0
+# d=""
+# p=num
+# for i in str(num):
+#     d=num%10
+#     c=c*10+d
+#     num=num//10
+# if p==c:
+#     print("Palindrome")
+# else:
+#     print("Non Palindrome")

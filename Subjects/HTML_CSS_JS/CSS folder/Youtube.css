@@ -1,0 +1,403 @@
+* {
+    margin: 0px;
+    pad: 0px;
+
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    background-color: #181818;
+}
+
+.side_youtube {
+    /* border: 1px solid white; */
+    height: 160vh;
+    width: 15vw;
+    background-color: #212121;
+    column-gap: 15px;
+}
+
+.Youtube_logo {
+    border: 1px solid whitesmoke;
+    height: 6vh;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.aside_hearder_hambuger {
+    /* border: 1px solid yellow; */
+    width: 40px;
+    display: flex;
+    background-image: url(Youtube/hambarger.png );
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-left: -90px;
+}
+
+.aside_hearder_logo {
+    /* border: 3px solid yellowgreen; */
+    display: flex;
+    width: 140px;
+    /* height: 140px; */
+    background-image: url(Youtube/Youtube\ logo.png );
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-left: -85px;
+    /* padding-left: -10px; */
+}
+
+.homexploreshortsubscript {
+    /* border: 1px solid red; */
+    height: 190px;
+    width: 15vw;
+    margin-top: -5px;
+
+}
+
+.helo {
+    /* border: 1px solid blue; */
+    height: 188px;
+}
+
+.home_penala {
+    /* border: 1px solid green; */
+    height: 30%;
+    width: 91%;
+    display: flex;
+    /* justify-content: space-around; */
+    /* justify-content: center; */
+    gap: 15px;
+    padding-left: 10px;
+    background-color: #595858;
+}
+
+.home_penal {
+    /* border: 1px solid green; */
+    height: 50px;
+    width: 91%;
+    display: flex;
+    /* justify-content: space-around; */
+    /* justify-content: center; */
+    gap: 15px;
+    padding-left: 10px;
+}
+
+.side_bar {
+    /* border: 1px solid blue; */
+    height: 100%;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.side_bar img {
+    height: 34px;
+}
+
+.home_one {
+    /* border: 1px solid goldenrod; */
+    display: flex;
+    justify-content: first baseline;
+    align-items: center;
+
+}
+
+.home_one a {
+    text-decoration: none;
+    color: white;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+    line-height: 2rem;
+}
+
+.hr {
+    border: 1px solid #303030;
+    height: 2px;
+    width: 13vw;
+    background-color: #303030;
+}
+
+.hri {
+    border: 1px solid #303030;
+    height: 2px;
+    width: 13vw;
+    background-color: #303030;
+
+}
+
+
+
+
+.homexploreshortsubscripti {
+    /* border: 1px solid red; */
+    height: 370px;
+    width: 15vw;
+}
+
+.heloi {
+    /* border: 1px solid blue; */
+    height: 368px;
+}
+
+.home_penali {
+    /* border: 1px solid   green; */
+    height: 55px;
+    width: 91%;
+    display: flex;
+    /* justify-content: space-around; */
+    /* justify-content: center; */
+    gap: 15px;
+    padding-left: 10px;
+}
+
+.side_bari {
+    /* border: 1px solid blue; */
+    height: 100%;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.side_bari img {
+    height: 34px;
+}
+
+.home_onei {
+    /* border: 1px solid goldenrod; */
+    display: flex;
+    justify-content: first baseline;
+    align-items: center;
+
+
+}
+
+.home_onei a {
+    text-decoration: none;
+    color: white;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+    line-height: 2rem;
+}
+
+.subscr {
+    /* text-decoration: none; */
+    color: #AAAA;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding-left: 19px;
+}
+
+.main_youtube_body {
+    border: 1px solid white;
+    height: 140vh;
+    width: 100vw;
+}
+
+.searching_part_icon {
+    border: 1px solid rgb(255, 255, 255);
+    height: 80px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.searching_section {
+    /* border: 1px solid #00ff26; */
+    height: 60px;
+    width: 900px;
+    margin-left: 250px;
+    display: flex;
+    border-radius: 30px;
+    /* justify-content: space-between; */
+}
+
+.searching_part {
+    border: 1px solid#2A2A2A;
+    width: 650px;
+    height: 57px;
+    border-radius: 30px 0 0 30px;
+    color: #757575;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: first baseline;
+    padding-left: 30px;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+    line-height: 2rem;
+}
+
+
+
+.searching_icon {
+    border: 1px solid #2A2A2A;
+    width: 110px;
+    height: 57px;
+    border-radius: 0 30px 30px 0;
+    background-color: #272727;
+    background-image: url(Youtube/search.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.mic {
+    border: 1px solid #2A2A2A;
+    border-radius: 50%;
+    height: 54px;
+    width: 54px;
+    margin-left: 50px;
+    background-color: #272727;
+    background-image: url(Youtube/mic.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.create_section {
+    border: 1px solid greenyellow;
+    width: 200px;
+    height: 38px;
+}
+
+.all {
+    border: 1px solid white;
+    height: 10vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+
+}
+
+.all_one {
+    border: 2px solid white;
+    border-radius: 10px;
+    background-color: white;
+    height: 55px;
+    width: 55px;
+    display: flex;
+    /* justify-items: center; */
+    padding-left: 25px;
+    align-items: center;
+    color: black;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+    line-height: 2rem;
+
+}
+
+.all_two {
+    border: 2px solid #282727;
+    border-radius: 10px;
+    background-color: #282727;
+    height: 55px;
+    /* width: 55px; */
+    display: flex;
+    /* justify-items: center; */
+    padding-left: 25px;
+    padding-right: 25px;
+    align-items: center;
+    color: white;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+    line-height: 2rem;
+
+}
+
+.all_three {
+    border: 1px solid white;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-image: url(Youtube/down_arrow.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    /* box-shadow: inset; */
+
+}
+
+.video_section {
+    border: 1px solid rgb(254, 114, 114);
+    height: 120vh;
+}
+
+.Video_part {
+    border: 1px solid yellow;
+    height: 47vh;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.video_series {
+    border: 1px solid blue;
+    height: 45vh;
+    width: 19.5vw;
+}
+
+.video_video {
+    border: 1px solid rgb(123, 185, 0);
+    height: 255px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.video_video img {
+    height: 250px;
+
+
+}
+
+.Video_title {
+    border: 1px solid palevioletred;
+    height: 200px;
+    display: flex;
+}
+
+.video_logo{
+    border: 1px solid white;
+    width: 90px;
+    display: flex;
+    justify-content: center;
+}
+
+.video_logo img{
+    height: 85px;
+}
+
+.Video_title_series{
+    border: 1px solid white;
+    width: 350px;
+}
+
+.Video_title_series p{
+    border: 1px solid green;
+    color: white;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.Video_title_series div{
+    border: 1px solid white;
+    height: 120px;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: x-large;
+}
