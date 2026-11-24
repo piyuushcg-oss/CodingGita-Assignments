@@ -49,6 +49,17 @@
 
 // question-04
 
+// let num=["Ram", "Shyam", "Sumit", "Mohan", "Mahima", "Manav"];
+// let c=" ";
+// for (let i=0; i<=num.length-1; i++){
+//     // console.log(num[i])
+//     if (num[i].startsWith("S")){
+//         console.log(num[i])
+//         break
+//     }
+// }
+
+
 
 
 
