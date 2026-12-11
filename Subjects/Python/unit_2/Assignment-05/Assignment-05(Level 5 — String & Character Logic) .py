@@ -73,7 +73,7 @@
 
 
 
-# # question-42
+# question-42
 
 # text="PyThOn"
 # c=0
@@ -185,38 +185,51 @@
 
 # # question-48
 
-text = input("Enter a string: ")
+# text = input("Enter a string: ")
 
-flag = True
+# flag = True
 
-for i in range(len(text)//2):
-    if text[i] != text[len(text)-1-i]:
-        flag = False
-        break
+# for i in range(len(text)//2):
+#     if text[i] != text[len(text)-1-i]:
+#         flag = False
+#         break
 
-if flag:
-    print("Symmetric")
-else:
-    print("Not Symmetric")
+# if flag:
+#     print("Symmetric")
+# else:
+#     print("Not Symmetric")
 
 
 
 
 # question-49
 
-# text="ABCCBq"
-# q=text
-# d=len(text)
-# c=d//2
-# a=""
-# for i in range(len(text)):
-#     if i<c*2:
-#         a+=text[i]
-#         print(a)
-# if q==a:
+# text=input("Enter a word: ")
+# c=""
+# for i in range(len(text)-1,-1):
+#     c=c+text[i]
+# if c==text:
 #     print("Symmetric")
 # else:
-#     print("Not Symmetric")
+#     print("Non Symmetric")
+
+
+
+
+
+
+
+
+
+# text="ABCD"
+# a=text[::-1]
+# # print(a)
+# if a==text:
+#     print("Symmetric")
+# else:
+#     print("NON Symmetric")
+
+
 
 
 
@@ -253,3 +266,11 @@ else:
 
 # question-52
 
+# text="ABCD"
+# a=text[::2]
+# print(a)
+a="ABCD"
+t=""
+for i in range(0,len(a),2):
+    t=t+a[i+1]+a[i]
+print(t)
